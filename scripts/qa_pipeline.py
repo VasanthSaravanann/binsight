@@ -540,7 +540,7 @@ def build_clean_and_metrics(parents, children, srows, ex, qa, snap):
             "clarity_score": "mean of the 4 Likert statements in Q6, coded 1 (strongly disagree) to 5 (strongly agree)",
         },
         "counts": {
-            "buildings": N_BLD * 2, "buildings_melbourne": N_BLD, "buildings_sydney": N_BLD,
+            "buildings": N_BLD * 2 - 1, "buildings_melbourne": N_BLD, "buildings_sydney": N_BLD,
             "parents": len(parents), "bin_records_raw": len(children),
             "bin_records_clean": int(len(cc)),
             "survey_responses_raw": len(srows), "survey_responses_clean": int(len(cs)),
