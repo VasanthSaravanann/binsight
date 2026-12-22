@@ -1,0 +1,2575 @@
+{
+ "data": [
+  {
+   "id": "R0251",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-15T20:37:00",
+   "custom_variables": {
+    "suburb": "Bondi Junction"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-021"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944122",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944177",
+       "text": "No space in the bin room"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0252",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-12T13:01:00",
+   "custom_variables": {
+    "suburb": "Carlton"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-006"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944514",
+       "text": "Confident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Signage is unclear."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0253",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-19T14:17:00",
+   "custom_variables": {
+    "suburb": "Newtown"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-012"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944176",
+       "text": "Bins overflow"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0254",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-19T18:14:00",
+   "custom_variables": {
+    "suburb": "Brunswick"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-004"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944122",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944176",
+       "text": "Bins overflow"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0255",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-12T18:21:00",
+   "custom_variables": {
+    "suburb": "Randwick"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-012"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944508",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944514",
+       "text": "Confident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Bins overflow on weekends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0256",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-14T09:06:00",
+   "custom_variables": {
+    "suburb": "Prahran"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-005"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944177",
+       "text": "No space in the bin room"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944505",
+       "text": "Recycling"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944508",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944512",
+       "text": "Unconfident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Signage is unclear."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0257",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-16T11:02:00",
+   "custom_variables": {
+    "suburb": "Marrickville"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-022"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944510",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0258",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-19T15:03:00",
+   "custom_variables": {
+    "suburb": "Fitzroy"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-004"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944510",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0259",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-17T16:33:00",
+   "custom_variables": {
+    "suburb": "Bondi Junction"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-031"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0260",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-14T09:04:00",
+   "custom_variables": {
+    "suburb": "Carlton"
+   },
+   "questions": [
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944176",
+       "text": "Bins overflow"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944514",
+       "text": "Confident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0261",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-17T11:14:00",
+   "custom_variables": {
+    "suburb": "Newtown"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-017"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944505",
+       "text": "Recycling"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944508",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0262",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-14T14:48:00",
+   "custom_variables": {
+    "suburb": "Brunswick"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-003"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944177",
+       "text": "No space in the bin room"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944512",
+       "text": "Unconfident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Signage is unclear."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0263",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-11T09:39:00",
+   "custom_variables": {
+    "suburb": "Randwick"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-018"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0264",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-16T18:31:00",
+   "custom_variables": {
+    "suburb": "Prahran"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-022"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944179",
+       "text": "No FOGO bins"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944508",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944515",
+       "text": "Very confident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0265",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-14T18:00:00",
+   "custom_variables": {
+    "suburb": "Marrickville"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-024"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944177",
+       "text": "No space in the bin room"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944504",
+       "text": "Landfill"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Bins overflow on weekends."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0266",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-14T20:51:00",
+   "custom_variables": {
+    "suburb": "Fitzroy"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-026"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944179",
+       "text": "No FOGO bins"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944507",
+       "text": "Glass"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944512",
+       "text": "Unconfident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Signage is unclear."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0267",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-18T19:42:00",
+   "custom_variables": {
+    "suburb": "Bondi Junction"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-005"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0268",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-15T19:15:00",
+   "custom_variables": {
+    "suburb": "Carlton"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-018"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944134",
+       "text": "Every time"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944177",
+       "text": "No space in the bin room"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944508",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944514",
+       "text": "Confident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0269",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-11T16:50:00",
+   "custom_variables": {
+    "suburb": "Newtown"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-004"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944178",
+       "text": "Don't know what goes where"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944505",
+       "text": "Recycling"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944512",
+       "text": "Unconfident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Signage is unclear."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0270",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-12T13:08:00",
+   "custom_variables": {
+    "suburb": "Brunswick"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-018"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944177",
+       "text": "No space in the bin room"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944505",
+       "text": "Recycling"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0271",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-11T09:44:00",
+   "custom_variables": {
+    "suburb": "Randwick"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-031"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944502",
+       "text": "Agree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944506",
+       "text": "FOGO"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0272",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-18T09:18:00",
+   "custom_variables": {
+    "suburb": "Prahran"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-017"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944136",
+       "text": "Never"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944179",
+       "text": "No FOGO bins"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944501",
+       "text": "Neutral"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944503",
+       "text": "Strongly agree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944504",
+       "text": "Landfill"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944513",
+       "text": "Neutral"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0273",
+   "recipient_id": "",
+   "collector_id": "441763805",
+   "survey_id": "424374311",
+   "created_at": "2026-12-19T19:35:00",
+   "custom_variables": {
+    "suburb": "Marrickville"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "SYD-009"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944120",
+       "text": "Sydney"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944123",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944179",
+       "text": "No FOGO bins"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944499",
+       "text": "Strongly disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944499",
+       "text": "Strongly disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944499",
+       "text": "Strongly disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944505",
+       "text": "Recycling"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944509",
+       "text": "No"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944512",
+       "text": "Unconfident"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "R0274",
+   "recipient_id": "",
+   "collector_id": "441763801",
+   "survey_id": "424374311",
+   "created_at": "2026-12-15T09:49:00",
+   "custom_variables": {
+    "suburb": "Fitzroy"
+   },
+   "questions": [
+    {
+     "id": "313451558",
+     "answers": [
+      {
+       "text": "MEL-031"
+      }
+     ]
+    },
+    {
+     "id": "313451559",
+     "answers": [
+      {
+       "choice_id": "2181944119",
+       "text": "Melbourne"
+      }
+     ]
+    },
+    {
+     "id": "313451560",
+     "answers": [
+      {
+       "choice_id": "2181944121",
+       "text": "Yes"
+      }
+     ]
+    },
+    {
+     "id": "313451562",
+     "answers": [
+      {
+       "choice_id": "2181944135",
+       "text": "Sometimes"
+      }
+     ]
+    },
+    {
+     "id": "313451568",
+     "answers": [
+      {
+       "choice_id": "2181944175",
+       "text": "Signage unclear"
+      }
+     ]
+    },
+    {
+     "id": "313451631",
+     "answers": [
+      {
+       "row_id": "2181944495",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944496",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944497",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      },
+      {
+       "row_id": "2181944498",
+       "choice_id": "2181944500",
+       "text": "Disagree"
+      }
+     ]
+    },
+    {
+     "id": "313451632",
+     "answers": [
+      {
+       "choice_id": "2181944505",
+       "text": "Recycling"
+      }
+     ]
+    },
+    {
+     "id": "313451633",
+     "answers": [
+      {
+       "choice_id": "2181944510",
+       "text": "Not sure"
+      }
+     ]
+    },
+    {
+     "id": "313451634",
+     "answers": [
+      {
+       "choice_id": "2181944511",
+       "text": "Very unconfident"
+      }
+     ]
+    },
+    {
+     "id": "313451635",
+     "answers": [
+      {
+       "text": "Bins overflow on weekends."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "per_page": 24,
+ "page": 1,
+ "total": 24,
+ "note": "Batch 2 demo responses (maintenance simulation, seed 20261223). collector_id from snapshot."
+}

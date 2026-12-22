@@ -1,0 +1,4 @@
+defect_id,batch,source,record_id,rule_id,field,planted_value,expected_flag,note,status
+D045,2,audit,SYD-031-REC,R-01,photo_url,,R-01,contamination_flag=Yes with blank photo (new building SYD-031),active
+D046,2,audit,P-MEL-031,R-03,building_id,MEL_031,R-03,typo for MEL-031 (new building),active
+D047,2,survey,R0260,R-06,building_id,,R-06,blank building_id (batch 2 survey),active

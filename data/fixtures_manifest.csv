@@ -1,0 +1,33 @@
+key,value
+seed,20261222
+generated_at,2026-12-22
+dataset,generated demo dataset (seed 20261222); suburb/council names illustrative
+buildings_total,60
+buildings_melbourne,30
+buildings_sydney,30
+streams_vic,"Landfill,Recycling,FOGO,Glass"
+streams_nsw,"Landfill,Recycling,FOGO"
+bin_rows_total,212
+bin_rows_base,209
+bin_rows_duplicates,3
+survey_responses,250
+survey_melbourne,125
+survey_sydney,125
+survey_questions,10
+survey_skip_logic,not available on Basic plan — conditional branch resolved in analysis (R-10)
+survey_collector_id_status,PENDING — two UI weblink collectors to be created (free plan blocks API create)
+defects_total,44
+defects_audit,15
+defects_survey,29
+range_kg_FOGO_240L,50-110
+range_kg_FOGO_660L,130-260
+range_kg_FOGO_1100L,210-420
+range_kg_Glass_240L,120-200
+range_kg_Glass_660L,250-400
+range_kg_Glass_1100L,400-600
+range_kg_Landfill_240L,40-90
+range_kg_Landfill_660L,120-250
+range_kg_Landfill_1100L,200-400
+range_kg_Recycling_240L,35-80
+range_kg_Recycling_660L,110-230
+range_kg_Recycling_1100L,190-380

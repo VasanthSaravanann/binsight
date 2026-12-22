@@ -1,0 +1,5 @@
+record_id,building_id,audit_date,city,suburb,council,gps_coords,auditor_name,notes
+P-MEL-031,MEL_031,2026-12-10,Melbourne,Prahran,Stonnington,"-37.86097,144.99655",AUD-02,Demo fixture batch 2 (seed 20261223)
+P-SYD-031,SYD-031,2026-12-10,Sydney,Marrickville,Inner West,"-33.90041,151.16437",AUD-05,Demo fixture batch 2 (seed 20261223)
+P-MEL-005-R2,MEL-005,2026-12-08,Melbourne,Fitzroy,Yarra,"-37.80203,144.96914",AUD-03,Demo fixture batch 2 re-audit (seed 20261223)
+P-SYD-012-R2,SYD-012,2026-12-08,Sydney,Bondi Junction,Waverley,"-33.89924,151.25665",AUD-03,Demo fixture batch 2 re-audit (seed 20261223)

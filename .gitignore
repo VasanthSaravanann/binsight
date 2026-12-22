@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+data/.sm_quota.json
+data/export_building_audit.csv
+data/fulcrum_import_children.zip
+.vercel/
+# real-data QA strand: raw council CSV is local-only (QA outputs are committed)
+data/real_council/raw_full.csv

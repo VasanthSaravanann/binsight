@@ -1,0 +1,213 @@
+fulcrum_parent_id,stream,bin_size_L,fullness_pct,weight_kg,contamination_flag,contamination_category,photo_url
+19b25cd1-3f7c-453e-b1f8-6c5c153b93b9,Landfill,240,50,47.8,No,None,https://synth.invalid/photos/mel-001-landfill.jpg
+19b25cd1-3f7c-453e-b1f8-6c5c153b93b9,Recycling,240,25,54.0,Yes,Textiles,https://synth.invalid/photos/mel-001-recycling.jpg
+19b25cd1-3f7c-453e-b1f8-6c5c153b93b9,FOGO,240,54,81.2,No,None,https://synth.invalid/photos/mel-001-fogo.jpg
+19b25cd1-3f7c-453e-b1f8-6c5c153b93b9,Glass,240,90,155.9,No,None,https://synth.invalid/photos/mel-001-glass.jpg
+08e1bec5-823f-4baf-9d35-3d6394c92a8f,Landfill,1100,29,287.5,No,None,https://synth.invalid/photos/mel-002-landfill.jpg
+08e1bec5-823f-4baf-9d35-3d6394c92a8f,Recycling,1100,35,193.5,No,None,https://synth.invalid/photos/mel-002-recycling.jpg
+08e1bec5-823f-4baf-9d35-3d6394c92a8f,FOGO,1100,67,390.9,Yes,Bagged Recycling,https://synth.invalid/photos/mel-002-fogo.jpg
+08e1bec5-823f-4baf-9d35-3d6394c92a8f,Glass,1100,33,409.0,No,None,https://synth.invalid/photos/mel-002-glass.jpg
+122ea8b9-2552-4cda-9121-2e6b93e0d2e2,Landfill,660,39,200.0,No,None,https://synth.invalid/photos/mel-003-landfill.jpg
+122ea8b9-2552-4cda-9121-2e6b93e0d2e2,Recycling,660,42,172.5,Yes,Soft Plastics,
+122ea8b9-2552-4cda-9121-2e6b93e0d2e2,FOGO,660,71,131.6,No,None,https://synth.invalid/photos/mel-003-fogo.jpg
+122ea8b9-2552-4cda-9121-2e6b93e0d2e2,Glass,660,86,257.4,No,None,https://synth.invalid/photos/mel-003-glass.jpg
+af02ff2a-ec77-40bb-a2be-fd22b9d2892a,Landfill,240,30,-12.5,No,None,https://synth.invalid/photos/mel-004-landfill.jpg
+af02ff2a-ec77-40bb-a2be-fd22b9d2892a,Recycling,240,69,53.0,Yes,Bagged Recycling,https://synth.invalid/photos/mel-004-recycling.jpg
+af02ff2a-ec77-40bb-a2be-fd22b9d2892a,FOGO,240,39,71.7,No,None,https://synth.invalid/photos/mel-004-fogo.jpg
+af02ff2a-ec77-40bb-a2be-fd22b9d2892a,Glass,240,63,183.7,Yes,Bagged Recycling,https://synth.invalid/photos/mel-004-glass.jpg
+42277959-5801-492a-a6cf-62e2658d4170,Landfill,240,40,53.2,No,None,https://synth.invalid/photos/mel-005-landfill.jpg
+42277959-5801-492a-a6cf-62e2658d4170,Recycling,240,38,56.0,No,None,https://synth.invalid/photos/mel-005-recycling.jpg
+42277959-5801-492a-a6cf-62e2658d4170,FOGO,240,81,83.5,No,None,https://synth.invalid/photos/mel-005-fogo.jpg
+42277959-5801-492a-a6cf-62e2658d4170,Glass,240,71,168.7,No,None,https://synth.invalid/photos/mel-005-glass.jpg
+167eb091-56d8-4cf1-8ff5-51cbfd062199,Landfill,240,93,51.6,No,None,https://synth.invalid/photos/mel-006-landfill.jpg
+167eb091-56d8-4cf1-8ff5-51cbfd062199,Recycling,240,49,37.9,No,None,https://synth.invalid/photos/mel-006-recycling.jpg
+167eb091-56d8-4cf1-8ff5-51cbfd062199,FOGO,240,44,92.5,No,None,https://synth.invalid/photos/mel-006-fogo.jpg
+167eb091-56d8-4cf1-8ff5-51cbfd062199,Glass,240,52,157.6,Yes,Bagged Recycling,https://synth.invalid/photos/mel-006-glass.jpg
+0f841b15-08b0-424e-aa19-99896df860ca,Landfill,1100,67,341.8,No,None,https://synth.invalid/photos/mel-007-landfill.jpg
+0f841b15-08b0-424e-aa19-99896df860ca,Recycling,1100,31,338.0,No,None,https://synth.invalid/photos/mel-007-recycling.jpg
+0f841b15-08b0-424e-aa19-99896df860ca,FOGO,1100,89,413.9,Yes,Textiles,https://synth.invalid/photos/mel-007-fogo.jpg
+0f841b15-08b0-424e-aa19-99896df860ca,Glass,1100,67,466.4,No,None,https://synth.invalid/photos/mel-007-glass.jpg
+a6a3ba4b-7226-49e4-8a09-8862bd047b0d,Landfill,660,87,148.7,No,None,https://synth.invalid/photos/mel-008-landfill.jpg
+a6a3ba4b-7226-49e4-8a09-8862bd047b0d,Recycling,660,90,999.0,Yes,Bagged Recycling,https://synth.invalid/photos/mel-008-recycling.jpg
+a6a3ba4b-7226-49e4-8a09-8862bd047b0d,FOGO,660,67,179.6,No,None,https://synth.invalid/photos/mel-008-fogo.jpg
+a6a3ba4b-7226-49e4-8a09-8862bd047b0d,Glass,660,33,383.8,Yes,Bagged Recycling,https://synth.invalid/photos/mel-008-glass.jpg
+1d72c9ae-cdb7-4ee8-87f4-d9ca34ad8603,Landfill,240,81,56.6,No,None,https://synth.invalid/photos/mel-009-landfill.jpg
+1d72c9ae-cdb7-4ee8-87f4-d9ca34ad8603,Recycling,240,75,38.5,No,None,https://synth.invalid/photos/mel-009-recycling.jpg
+1d72c9ae-cdb7-4ee8-87f4-d9ca34ad8603,FOGO,240,21,93.4,No,None,https://synth.invalid/photos/mel-009-fogo.jpg
+1d72c9ae-cdb7-4ee8-87f4-d9ca34ad8603,Glass,240,26,176.7,Yes,Bagged Recycling,https://synth.invalid/photos/mel-009-glass.jpg
+20d7e98f-0486-40c7-a6b2-d717c040a84a,Landfill,660,85,200.9,No,None,https://synth.invalid/photos/mel-010-landfill.jpg
+20d7e98f-0486-40c7-a6b2-d717c040a84a,Recycling,660,68,181.8,Yes,Soft Plastics,https://synth.invalid/photos/mel-010-recycling.jpg
+20d7e98f-0486-40c7-a6b2-d717c040a84a,FOGO,660,50,227.0,No,None,https://synth.invalid/photos/mel-010-fogo.jpg
+20d7e98f-0486-40c7-a6b2-d717c040a84a,Glass,660,77,304.7,No,None,https://synth.invalid/photos/mel-010-glass.jpg
+4214647b-c4f7-4b27-b860-0ac6432f96b2,Landfill,660,30,228.3,No,None,https://synth.invalid/photos/mel-011-landfill.jpg
+4214647b-c4f7-4b27-b860-0ac6432f96b2,Recycling,660,50,135.2,Yes,Organics in Recycling,
+4214647b-c4f7-4b27-b860-0ac6432f96b2,FOGO,660,61,148.0,No,None,https://synth.invalid/photos/mel-011-fogo.jpg
+4214647b-c4f7-4b27-b860-0ac6432f96b2,Glass,660,78,387.2,No,None,https://synth.invalid/photos/mel-011-glass.jpg
+45062466-f430-4290-a034-498ce2b5da10,Landfill,1100,59,273.5,No,None,https://synth.invalid/photos/mel-012-landfill.jpg
+45062466-f430-4290-a034-498ce2b5da10,Recycling,1100,92,258.2,No,None,https://synth.invalid/photos/mel-012-recycling.jpg
+45062466-f430-4290-a034-498ce2b5da10,FOGO,1100,56,315.8,No,None,https://synth.invalid/photos/mel-012-fogo.jpg
+45062466-f430-4290-a034-498ce2b5da10,Glass,1100,27,541.5,No,None,https://synth.invalid/photos/mel-012-glass.jpg
+77bcbc44-50bc-4c6f-a9e8-64bd15869fab,Landfill,1100,42,344.3,No,None,https://synth.invalid/photos/mel-013-landfill.jpg
+77bcbc44-50bc-4c6f-a9e8-64bd15869fab,Recycling,1100,61,326.3,No,None,https://synth.invalid/photos/mel-013-recycling.jpg
+77bcbc44-50bc-4c6f-a9e8-64bd15869fab,FOGO,1100,56,248.3,Yes,Soft Plastics,https://synth.invalid/photos/mel-013-fogo.jpg
+77bcbc44-50bc-4c6f-a9e8-64bd15869fab,Glass,1100,21,443.6,No,None,https://synth.invalid/photos/mel-013-glass.jpg
+0a0b49a7-34a4-4d43-b8b5-bd6737c64855,Landfill,1100,88,281.7,No,None,https://synth.invalid/photos/mel-014-landfill.jpg
+0a0b49a7-34a4-4d43-b8b5-bd6737c64855,Recycling,1100,48,364.4,No,None,https://synth.invalid/photos/mel-014-recycling.jpg
+0a0b49a7-34a4-4d43-b8b5-bd6737c64855,FOGO,1100,88,272.6,No,None,https://synth.invalid/photos/mel-014-fogo.jpg
+0a0b49a7-34a4-4d43-b8b5-bd6737c64855,Glass,1100,27,434.5,No,None,https://synth.invalid/photos/mel-014-glass.jpg
+699a7510-faff-430d-b762-38a6ca06d905,Landfill,1100,75,332.0,No,None,https://synth.invalid/photos/mel-015-landfill.jpg
+699a7510-faff-430d-b762-38a6ca06d905,Recycling,1100,84,212.5,No,None,https://synth.invalid/photos/mel-015-recycling.jpg
+699a7510-faff-430d-b762-38a6ca06d905,FOGO,1100,75,393.8,No,None,https://synth.invalid/photos/mel-015-fogo.jpg
+699a7510-faff-430d-b762-38a6ca06d905,Glass,1100,74,545.6,No,None,https://synth.invalid/photos/mel-015-glass.jpg
+d9c82b7a-b96c-43d0-bb78-16a13e5432a1,Landfill,240,86,62.6,No,None,https://synth.invalid/photos/mel-016-landfill.jpg
+d9c82b7a-b96c-43d0-bb78-16a13e5432a1,Recycling,240,25,55.9,No,None,https://synth.invalid/photos/mel-016-recycling.jpg
+d9c82b7a-b96c-43d0-bb78-16a13e5432a1,FOGO,240,80,100.8,No,None,https://synth.invalid/photos/mel-016-fogo.jpg
+d9c82b7a-b96c-43d0-bb78-16a13e5432a1,Glass,240,66,127.0,No,None,https://synth.invalid/photos/mel-016-glass.jpg
+05a91125-4a4b-4bd9-bb91-8134247b4182,Landfill,240,52,67.2,No,None,https://synth.invalid/photos/mel-017-landfill.jpg
+05a91125-4a4b-4bd9-bb91-8134247b4182,Recycling,240,64,58.7,Yes,Soft Plastics,
+05a91125-4a4b-4bd9-bb91-8134247b4182,FOGO,240,82,62.3,No,None,https://synth.invalid/photos/mel-017-fogo.jpg
+34892b65-6844-465d-99d9-9573b6690517,Landfill,660,92,125.8,No,None,https://synth.invalid/photos/mel-018-landfill.jpg
+34892b65-6844-465d-99d9-9573b6690517,Recycling,660,37,140.7,No,None,https://synth.invalid/photos/mel-018-recycling.jpg
+34892b65-6844-465d-99d9-9573b6690517,FOGO,660,74,188.5,No,None,https://synth.invalid/photos/mel-018-fogo.jpg
+34892b65-6844-465d-99d9-9573b6690517,Glass,660,90,384.4,No,None,https://synth.invalid/photos/mel-018-glass.jpg
+c7a1b0fb-6447-44ca-9ea0-4b104cf77811,Landfill,660,78,162.6,No,None,https://synth.invalid/photos/mel-019-landfill.jpg
+c7a1b0fb-6447-44ca-9ea0-4b104cf77811,Recycling,660,74,110.7,Yes,E-Waste,https://synth.invalid/photos/mel-019-recycling.jpg
+c7a1b0fb-6447-44ca-9ea0-4b104cf77811,FOGO,660,63,248.1,No,None,https://synth.invalid/photos/mel-019-fogo.jpg
+c7a1b0fb-6447-44ca-9ea0-4b104cf77811,Glass,660,75,301.8,No,None,https://synth.invalid/photos/mel-019-glass.jpg
+0278c941-2619-4314-bc50-af6dcf786539,Landfill,240,91,71.4,No,None,https://synth.invalid/photos/mel-020-landfill.jpg
+0278c941-2619-4314-bc50-af6dcf786539,Recycling,240,94,71.1,No,None,https://synth.invalid/photos/mel-020-recycling.jpg
+0278c941-2619-4314-bc50-af6dcf786539,FOGO,240,84,70.1,Yes,Textiles,https://synth.invalid/photos/mel-020-fogo.jpg
+0278c941-2619-4314-bc50-af6dcf786539,Glass,240,87,196.5,Yes,Soft Plastics,https://synth.invalid/photos/mel-020-glass.jpg
+32421edd-ffe3-4933-8252-d022f7a01311,Landfill,660,50,180.2,No,None,https://synth.invalid/photos/mel-021-landfill.jpg
+32421edd-ffe3-4933-8252-d022f7a01311,Recycling,660,78,112.0,Yes,Soft Plastics,https://synth.invalid/photos/mel-021-recycling.jpg
+32421edd-ffe3-4933-8252-d022f7a01311,FOGO,660,57,999.0,No,None,https://synth.invalid/photos/mel-021-fogo.jpg
+32421edd-ffe3-4933-8252-d022f7a01311,Glass,660,87,391.5,No,None,https://synth.invalid/photos/mel-021-glass.jpg
+e9b5c607-9479-4558-85a5-37c490f79495,Landfill,1100,48,320.9,No,None,https://synth.invalid/photos/mel-022-landfill.jpg
+e9b5c607-9479-4558-85a5-37c490f79495,Recycling,1100,57,303.0,No,None,https://synth.invalid/photos/mel-022-recycling.jpg
+e9b5c607-9479-4558-85a5-37c490f79495,FOGO,1100,44,413.3,No,None,https://synth.invalid/photos/mel-022-fogo.jpg
+e9b5c607-9479-4558-85a5-37c490f79495,Glass,1100,39,444.3,No,None,https://synth.invalid/photos/mel-022-glass.jpg
+a7ca4f43-b49b-40cc-bd70-f4d97c4454ba,Landfill,660,27,182.5,No,None,https://synth.invalid/photos/mel-023-landfill.jpg
+a7ca4f43-b49b-40cc-bd70-f4d97c4454ba,Recycling,660,26,213.5,Yes,Textiles,https://synth.invalid/photos/mel-023-recycling.jpg
+a7ca4f43-b49b-40cc-bd70-f4d97c4454ba,FOGO,660,77,222.1,No,None,https://synth.invalid/photos/mel-023-fogo.jpg
+a7ca4f43-b49b-40cc-bd70-f4d97c4454ba,Glass,660,41,325.1,Yes,Soft Plastics,https://synth.invalid/photos/mel-023-glass.jpg
+a19dc569-4156-45f1-8f80-f27775b9799f,Landfill,660,77,160.9,No,None,https://synth.invalid/photos/mel-024-landfill.jpg
+a19dc569-4156-45f1-8f80-f27775b9799f,Recycling,660,94,206.8,Yes,Soft Plastics,https://synth.invalid/photos/mel-024-recycling.jpg
+a19dc569-4156-45f1-8f80-f27775b9799f,FOGO,660,34,147.1,No,None,https://synth.invalid/photos/mel-024-fogo.jpg
+a19dc569-4156-45f1-8f80-f27775b9799f,Glass,660,95,308.0,No,None,https://synth.invalid/photos/mel-024-glass.jpg
+4ed7602d-0bfa-489a-9652-842c0ea354b1,Landfill,240,37,60.6,No,None,https://synth.invalid/photos/mel-025-landfill.jpg
+4ed7602d-0bfa-489a-9652-842c0ea354b1,Recycling,240,51,-3.0,No,None,https://synth.invalid/photos/mel-025-recycling.jpg
+4ed7602d-0bfa-489a-9652-842c0ea354b1,FOGO,240,55,78.0,No,None,https://synth.invalid/photos/mel-025-fogo.jpg
+4ed7602d-0bfa-489a-9652-842c0ea354b1,Glass,240,31,199.7,Yes,Soft Plastics,https://synth.invalid/photos/mel-025-glass.jpg
+bf1a3c42-7647-4a2a-be83-40f0c530b014,Landfill,240,36,57.8,No,None,https://synth.invalid/photos/mel-026-landfill.jpg
+bf1a3c42-7647-4a2a-be83-40f0c530b014,Recycling,240,68,74.8,Yes,E-Waste,https://synth.invalid/photos/mel-026-recycling.jpg
+bf1a3c42-7647-4a2a-be83-40f0c530b014,FOGO,240,49,67.6,No,None,https://synth.invalid/photos/mel-026-fogo.jpg
+bf1a3c42-7647-4a2a-be83-40f0c530b014,Glass,240,73,190.9,No,None,https://synth.invalid/photos/mel-026-glass.jpg
+c3045507-0fd1-445c-b2dd-ad91b395e493,Landfill,240,61,76.8,No,None,https://synth.invalid/photos/mel-027-landfill.jpg
+c3045507-0fd1-445c-b2dd-ad91b395e493,Recycling,240,65,79.5,No,None,https://synth.invalid/photos/mel-027-recycling.jpg
+c3045507-0fd1-445c-b2dd-ad91b395e493,FOGO,240,94,81.9,No,None,https://synth.invalid/photos/mel-027-fogo.jpg
+c3045507-0fd1-445c-b2dd-ad91b395e493,Glass,240,46,190.8,No,None,https://synth.invalid/photos/mel-027-glass.jpg
+2de2b084-c721-4d5c-833b-52d1cfac86ba,Landfill,240,73,62.8,No,None,https://synth.invalid/photos/mel-028-landfill.jpg
+2de2b084-c721-4d5c-833b-52d1cfac86ba,Recycling,240,34,54.5,No,None,https://synth.invalid/photos/mel-028-recycling.jpg
+2de2b084-c721-4d5c-833b-52d1cfac86ba,FOGO,240,77,96.5,No,None,https://synth.invalid/photos/mel-028-fogo.jpg
+2de2b084-c721-4d5c-833b-52d1cfac86ba,Glass,240,49,165.2,Yes,Soft Plastics,https://synth.invalid/photos/mel-028-glass.jpg
+f7203b7e-17f8-4ae9-9b47-3d8919ee4268,Landfill,660,63,125.5,No,None,https://synth.invalid/photos/mel-029-landfill.jpg
+f7203b7e-17f8-4ae9-9b47-3d8919ee4268,Recycling,660,71,158.0,No,None,https://synth.invalid/photos/mel-029-recycling.jpg
+f7203b7e-17f8-4ae9-9b47-3d8919ee4268,FOGO,660,48,131.4,No,None,https://synth.invalid/photos/mel-029-fogo.jpg
+f7203b7e-17f8-4ae9-9b47-3d8919ee4268,Glass,660,56,375.4,No,None,https://synth.invalid/photos/mel-029-glass.jpg
+70a4477b-1d61-4f2a-83f7-c3df1abaaaf3,Landfill,660,74,142.5,No,None,https://synth.invalid/photos/mel-030-landfill.jpg
+70a4477b-1d61-4f2a-83f7-c3df1abaaaf3,Recycling,660,24,122.5,Yes,Bagged Recycling,https://synth.invalid/photos/mel-030-recycling.jpg
+70a4477b-1d61-4f2a-83f7-c3df1abaaaf3,FOGO,660,27,171.1,No,None,https://synth.invalid/photos/mel-030-fogo.jpg
+70a4477b-1d61-4f2a-83f7-c3df1abaaaf3,Glass,660,83,262.7,No,None,https://synth.invalid/photos/mel-030-glass.jpg
+7e93b047-9ecf-45db-a224-15afb5ddd377,Landfill,240,80,67.6,No,None,https://synth.invalid/photos/syd-001-landfill.jpg
+7e93b047-9ecf-45db-a224-15afb5ddd377,Recycling,240,40,70.3,No,None,https://synth.invalid/photos/syd-001-recycling.jpg
+7e93b047-9ecf-45db-a224-15afb5ddd377,FOGO,240,91,75.1,No,None,https://synth.invalid/photos/syd-001-fogo.jpg
+a7ac48cf-495c-41e0-9456-775f1f7c0213,Landfill,660,58,245.3,No,None,https://synth.invalid/photos/syd-002-landfill.jpg
+a7ac48cf-495c-41e0-9456-775f1f7c0213,Recycling,660,39,110.6,Yes,E-Waste,https://synth.invalid/photos/syd-002-recycling.jpg
+a7ac48cf-495c-41e0-9456-775f1f7c0213,FOGO,660,54,202.8,No,None,https://synth.invalid/photos/syd-002-fogo.jpg
+c551c76a-32b9-40c6-aefd-bc95cbcb6d6f,Landfill,660,70,178.6,No,None,https://synth.invalid/photos/syd-003-landfill.jpg
+c551c76a-32b9-40c6-aefd-bc95cbcb6d6f,Recycling,660,57,214.4,No,None,https://synth.invalid/photos/syd-003-recycling.jpg
+c551c76a-32b9-40c6-aefd-bc95cbcb6d6f,FOGO,660,36,240.3,No,None,https://synth.invalid/photos/syd-003-fogo.jpg
+8762a513-c521-469d-8414-c3d89b501a3d,Landfill,660,89,122.2,No,None,https://synth.invalid/photos/syd-004-landfill.jpg
+8762a513-c521-469d-8414-c3d89b501a3d,Recycling,660,63,222.4,No,None,https://synth.invalid/photos/syd-004-recycling.jpg
+8762a513-c521-469d-8414-c3d89b501a3d,FOGO,660,62,130.9,No,None,https://synth.invalid/photos/syd-004-fogo.jpg
+c91e3a81-af58-4b23-9703-2dfd0ff1c295,Landfill,240,60,84.9,No,None,https://synth.invalid/photos/syd-005-landfill.jpg
+c91e3a81-af58-4b23-9703-2dfd0ff1c295,Recycling,240,83,64.1,Yes,Bagged Recycling,
+c91e3a81-af58-4b23-9703-2dfd0ff1c295,FOGO,240,75,84.5,No,None,https://synth.invalid/photos/syd-005-fogo.jpg
+1774690c-af78-4ae3-bc18-e0a0ae231332,Landfill,1100,61,217.0,No,None,https://synth.invalid/photos/syd-006-landfill.jpg
+1774690c-af78-4ae3-bc18-e0a0ae231332,Recycling,1100,84,346.8,No,None,https://synth.invalid/photos/syd-006-recycling.jpg
+1774690c-af78-4ae3-bc18-e0a0ae231332,FOGO,1100,82,223.4,No,None,https://synth.invalid/photos/syd-006-fogo.jpg
+0403c8bd-ce70-4add-9601-71f2286b6448,Landfill,660,70,234.8,No,None,https://synth.invalid/photos/syd-007-landfill.jpg
+0403c8bd-ce70-4add-9601-71f2286b6448,Recycling,660,77,144.9,Yes,Soft Plastics,
+0403c8bd-ce70-4add-9601-71f2286b6448,FOGO,660,34,212.0,Yes,Soft Plastics,https://synth.invalid/photos/syd-007-fogo.jpg
+b8b15a3d-1407-495b-96f1-a414acfee404,Landfill,1100,31,243.0,No,None,https://synth.invalid/photos/syd-008-landfill.jpg
+b8b15a3d-1407-495b-96f1-a414acfee404,Recycling,1100,92,279.3,Yes,Textiles,https://synth.invalid/photos/syd-008-recycling.jpg
+b8b15a3d-1407-495b-96f1-a414acfee404,FOGO,1100,56,312.7,No,None,https://synth.invalid/photos/syd-008-fogo.jpg
+17c49e1a-6fe1-44a8-b48b-23ffebfda91c,Landfill,240,54,44.2,No,None,https://synth.invalid/photos/syd-009-landfill.jpg
+17c49e1a-6fe1-44a8-b48b-23ffebfda91c,Recycling,240,36,69.3,No,None,https://synth.invalid/photos/syd-009-recycling.jpg
+17c49e1a-6fe1-44a8-b48b-23ffebfda91c,FOGO,240,25,62.3,No,None,https://synth.invalid/photos/syd-009-fogo.jpg
+e0285e83-7855-4d32-870f-a609fdbcdb40,Landfill,1100,21,225.4,No,None,https://synth.invalid/photos/syd-010-landfill.jpg
+e0285e83-7855-4d32-870f-a609fdbcdb40,Recycling,1100,48,334.4,No,None,https://synth.invalid/photos/syd-010-recycling.jpg
+e0285e83-7855-4d32-870f-a609fdbcdb40,FOGO,1100,37,213.2,No,None,https://synth.invalid/photos/syd-010-fogo.jpg
+f210324c-0cc0-4d0f-ab1d-d0e0509c8c7b,Landfill,660,30,236.1,No,None,https://synth.invalid/photos/syd-011-landfill.jpg
+f210324c-0cc0-4d0f-ab1d-d0e0509c8c7b,Recycling,660,41,182.1,No,None,https://synth.invalid/photos/syd-011-recycling.jpg
+f210324c-0cc0-4d0f-ab1d-d0e0509c8c7b,FOGO,660,51,244.7,No,None,https://synth.invalid/photos/syd-011-fogo.jpg
+2fe1f603-5897-445f-b377-8b89d0873a97,Landfill,660,80,196.2,No,None,https://synth.invalid/photos/syd-012-landfill.jpg
+2fe1f603-5897-445f-b377-8b89d0873a97,Recycling,660,89,121.6,Yes,Organics in Recycling,https://synth.invalid/photos/syd-012-recycling.jpg
+2fe1f603-5897-445f-b377-8b89d0873a97,FOGO,660,50,148.0,Yes,Bagged Recycling,https://synth.invalid/photos/syd-012-fogo.jpg
+7d7708b5-2111-48b5-a998-6c8b033d2a55,Landfill,240,94,78.1,No,None,https://synth.invalid/photos/syd-013-landfill.jpg
+7d7708b5-2111-48b5-a998-6c8b033d2a55,Recycling,240,65,75.4,No,None,https://synth.invalid/photos/syd-013-recycling.jpg
+7d7708b5-2111-48b5-a998-6c8b033d2a55,FOGO,240,41,94.0,No,None,https://synth.invalid/photos/syd-013-fogo.jpg
+85d7ca20-8174-46ca-98a8-3f651581d419,Landfill,660,34,130.8,No,None,https://synth.invalid/photos/syd-014-landfill.jpg
+85d7ca20-8174-46ca-98a8-3f651581d419,Recycling,660,38,186.6,No,None,https://synth.invalid/photos/syd-014-recycling.jpg
+85d7ca20-8174-46ca-98a8-3f651581d419,FOGO,660,35,229.2,No,None,https://synth.invalid/photos/syd-014-fogo.jpg
+b1f73e12-9081-457e-b008-3f354180e7bd,Landfill,660,80,211.5,No,None,https://synth.invalid/photos/syd-015-landfill.jpg
+b1f73e12-9081-457e-b008-3f354180e7bd,Recycling,660,40,169.4,No,None,https://synth.invalid/photos/syd-015-recycling.jpg
+b1f73e12-9081-457e-b008-3f354180e7bd,FOGO,660,32,237.5,No,None,https://synth.invalid/photos/syd-015-fogo.jpg
+6490ce7d-0624-4d9b-899e-e4c65083866b,Landfill,660,63,232.9,No,None,https://synth.invalid/photos/syd-016-landfill.jpg
+6490ce7d-0624-4d9b-899e-e4c65083866b,Recycling,660,39,208.5,No,None,https://synth.invalid/photos/syd-016-recycling.jpg
+6490ce7d-0624-4d9b-899e-e4c65083866b,FOGO,660,63,209.7,No,None,https://synth.invalid/photos/syd-016-fogo.jpg
+fd03a68f-3b66-46b9-8af1-cc9727d3389a,Landfill,660,37,142.4,No,None,https://synth.invalid/photos/syd-017-landfill.jpg
+fd03a68f-3b66-46b9-8af1-cc9727d3389a,Recycling,660,23,217.1,No,None,https://synth.invalid/photos/syd-017-recycling.jpg
+fd03a68f-3b66-46b9-8af1-cc9727d3389a,FOGO,660,65,240.5,Yes,Soft Plastics,https://synth.invalid/photos/syd-017-fogo.jpg
+8d778f1d-8b70-4325-ac28-2f2e0c9f3997,Landfill,1100,81,254.2,No,None,https://synth.invalid/photos/syd-018-landfill.jpg
+8d778f1d-8b70-4325-ac28-2f2e0c9f3997,Recycling,1100,57,361.3,No,None,https://synth.invalid/photos/syd-018-recycling.jpg
+8d778f1d-8b70-4325-ac28-2f2e0c9f3997,FOGO,1100,76,370.7,Yes,Soft Plastics,https://synth.invalid/photos/syd-018-fogo.jpg
+cd7c3a22-2a65-4ad2-a65f-c77ae8fb3b75,Landfill,1100,72,203.9,No,None,https://synth.invalid/photos/syd-019-landfill.jpg
+cd7c3a22-2a65-4ad2-a65f-c77ae8fb3b75,Recycling,1100,50,278.5,Yes,Textiles,https://synth.invalid/photos/syd-019-recycling.jpg
+cd7c3a22-2a65-4ad2-a65f-c77ae8fb3b75,FOGO,1100,87,313.6,Yes,Textiles,https://synth.invalid/photos/syd-019-fogo.jpg
+4a25b0ef-47c0-4f03-a092-161174b83413,Landfill,240,60,76.5,No,None,https://synth.invalid/photos/syd-020-landfill.jpg
+4a25b0ef-47c0-4f03-a092-161174b83413,Recycling,240,95,79.4,No,None,https://synth.invalid/photos/syd-020-recycling.jpg
+4a25b0ef-47c0-4f03-a092-161174b83413,FOGO,240,44,75.1,No,None,https://synth.invalid/photos/syd-020-fogo.jpg
+c894879f-577c-4ecf-8355-4d4d4ef07037,Landfill,660,61,187.0,No,None,https://synth.invalid/photos/syd-021-landfill.jpg
+c894879f-577c-4ecf-8355-4d4d4ef07037,Recycling,660,80,181.0,No,None,https://synth.invalid/photos/syd-021-recycling.jpg
+c894879f-577c-4ecf-8355-4d4d4ef07037,FOGO,660,37,170.8,No,None,https://synth.invalid/photos/syd-021-fogo.jpg
+72e13bdf-dd72-44a4-94d3-0f6cd9fa647b,Landfill,240,95,77.1,No,None,https://synth.invalid/photos/syd-022-landfill.jpg
+72e13bdf-dd72-44a4-94d3-0f6cd9fa647b,Recycling,240,45,49.4,No,None,https://synth.invalid/photos/syd-022-recycling.jpg
+72e13bdf-dd72-44a4-94d3-0f6cd9fa647b,FOGO,240,62,74.3,Yes,Bagged Recycling,https://synth.invalid/photos/syd-022-fogo.jpg
+1f74cfe5-c525-43fd-9ab5-5915f4261940,Landfill,660,62,225.1,No,None,https://synth.invalid/photos/syd-023-landfill.jpg
+1f74cfe5-c525-43fd-9ab5-5915f4261940,Recycling,660,40,118.2,No,None,https://synth.invalid/photos/syd-023-recycling.jpg
+1f74cfe5-c525-43fd-9ab5-5915f4261940,FOGO,660,26,148.8,No,None,https://synth.invalid/photos/syd-023-fogo.jpg
+fb4a8782-8c6e-43df-9cda-4f0733b43be9,Landfill,1100,50,328.6,No,None,https://synth.invalid/photos/syd-024-landfill.jpg
+fb4a8782-8c6e-43df-9cda-4f0733b43be9,Recycling,1100,89,370.3,No,None,https://synth.invalid/photos/syd-024-recycling.jpg
+fb4a8782-8c6e-43df-9cda-4f0733b43be9,FOGO,1100,86,402.4,No,None,https://synth.invalid/photos/syd-024-fogo.jpg
+7718875f-e152-40cc-b118-ee9b5a5f1dff,Landfill,660,72,202.6,No,None,https://synth.invalid/photos/syd-025-landfill.jpg
+7718875f-e152-40cc-b118-ee9b5a5f1dff,Recycling,660,91,138.6,No,None,https://synth.invalid/photos/syd-025-recycling.jpg
+7718875f-e152-40cc-b118-ee9b5a5f1dff,FOGO,660,87,161.4,No,None,https://synth.invalid/photos/syd-025-fogo.jpg
+ba333f57-841d-4e71-a80e-4122f2dbe2aa,Landfill,1100,21,383.1,No,None,https://synth.invalid/photos/syd-026-landfill.jpg
+ba333f57-841d-4e71-a80e-4122f2dbe2aa,Recycling,1100,39,229.4,No,None,https://synth.invalid/photos/syd-026-recycling.jpg
+ba333f57-841d-4e71-a80e-4122f2dbe2aa,FOGO,1100,91,216.0,No,None,https://synth.invalid/photos/syd-026-fogo.jpg
+a2275e50-b9e6-4531-aa9c-6dd76869632d,Landfill,660,79,167.6,No,None,https://synth.invalid/photos/syd-027-landfill.jpg
+a2275e50-b9e6-4531-aa9c-6dd76869632d,Recycling,660,29,152.7,No,None,https://synth.invalid/photos/syd-027-recycling.jpg
+a2275e50-b9e6-4531-aa9c-6dd76869632d,FOGO,660,74,148.9,No,None,https://synth.invalid/photos/syd-027-fogo.jpg
+8504be5d-ac3e-47ba-b353-7f5a00ffef19,Landfill,660,58,212.3,No,None,https://synth.invalid/photos/syd-028-landfill.jpg
+8504be5d-ac3e-47ba-b353-7f5a00ffef19,Recycling,660,75,132.4,No,None,https://synth.invalid/photos/syd-028-recycling.jpg
+8504be5d-ac3e-47ba-b353-7f5a00ffef19,FOGO,660,84,140.2,No,None,https://synth.invalid/photos/syd-028-fogo.jpg
+e17d8e3c-0a6e-499f-acb5-ecbf4b059462,Landfill,240,40,66.2,No,None,https://synth.invalid/photos/syd-029-landfill.jpg
+e17d8e3c-0a6e-499f-acb5-ecbf4b059462,Recycling,240,43,38.4,No,None,https://synth.invalid/photos/syd-029-recycling.jpg
+e17d8e3c-0a6e-499f-acb5-ecbf4b059462,FOGO,240,48,68.6,No,None,https://synth.invalid/photos/syd-029-fogo.jpg
+0082b242-e1fd-46cc-bf46-38a226d3403c,Landfill,240,50,55.5,No,None,https://synth.invalid/photos/syd-030-landfill.jpg
+0082b242-e1fd-46cc-bf46-38a226d3403c,Recycling,240,42,43.1,No,None,https://synth.invalid/photos/syd-030-recycling.jpg
+0082b242-e1fd-46cc-bf46-38a226d3403c,FOGO,240,78,109.6,Yes,Textiles,https://synth.invalid/photos/syd-030-fogo.jpg
+122ea8b9-2552-4cda-9121-2e6b93e0d2e2,FOGO,660,71,131.6,No,None,https://synth.invalid/photos/mel-003-fogo.jpg
+a6a3ba4b-7226-49e4-8a09-8862bd047b0d,Landfill,660,87,148.7,No,None,https://synth.invalid/photos/mel-008-landfill.jpg
+c91e3a81-af58-4b23-9703-2dfd0ff1c295,Landfill,240,60,84.9,No,None,https://synth.invalid/photos/syd-005-landfill.jpg

@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BinSight — waste audit &amp; QA portal</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <h1>BinSight <span class="tag">waste audit &amp; QA</span></h1>
+    <p class="sub" id="subtitle">Multi-unit waste audit &amp; resident survey · Melbourne &amp; Sydney</p>
+  </div>
+  <div class="stamp" id="stamp">loading…</div>
+</header>
+
+<nav role="tablist" aria-label="Portal sections">
+  <button role="tab" id="tabbtn-data" aria-controls="tab-data" aria-selected="true" data-tab="data">Data &amp; QA</button>
+  <button role="tab" id="tabbtn-survey" aria-controls="tab-survey" aria-selected="false" data-tab="survey">Survey</button>
+  <button role="tab" id="tabbtn-reporting" aria-controls="tab-reporting" aria-selected="false" data-tab="reporting">Reporting</button>
+</nav>
+
+<main>
+  <!-- ===================== DATA & QA ===================== -->
+  <section id="tab-data" role="tabpanel" aria-labelledby="tabbtn-data" class="active">
+    <h2>Data &amp; QA</h2>
+    <div class="kpis" id="qa-kpis"></div>
+
+    <h2>QA scorecard — scored against the planted-defect ledger</h2>
+    <div class="card">
+      <table id="qa-scorecard"></table>
+      <p class="muted" id="qa-note"></p>
+    </div>
+
+    <div class="two">
+      <div class="card"><h3>Flags by rule</h3><table id="qa-rules"></table></div>
+      <div class="card">
+        <h3>Refresh &amp; downloads</h3>
+        <p class="muted" id="refresh-note"></p>
+        <p class="muted">Static snapshot — no upload endpoint. Regenerate everything with one command:
+          <code>./.venv/bin/python scripts/run_all.py</code></p>
+        <div class="dl">
+          <a href="downloads/QA_Exception_Log.xlsx">QA_Exception_Log.xlsx</a>
+          <a class="ghost" href="downloads/bin_records_clean.csv">clean bin records CSV</a>
+          <a class="ghost" href="downloads/survey_clean.csv">clean survey CSV</a>
+          <a class="ghost" href="data/metrics.json">metrics.json</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SURVEY ===================== -->
+  <section id="tab-survey" role="tabpanel" aria-labelledby="tabbtn-survey">
+    <h2>Survey — Resident Recycling &amp; Barriers</h2>
+    <div class="collectors" id="collectors"></div>
+    <h2>Response profile</h2>
+    <div class="kpis" id="survey-kpis"></div>
+    <div class="two" style="margin-top:12px">
+      <div class="card"><h3>Top resident barriers</h3><div id="barriers"></div></div>
+      <div class="card"><h3>FOGO bins reported</h3><div id="fogo"></div>
+        <h3 style="margin-top:14px">Signage clarity (1–5, by city)</h3><div id="city-clarity"></div>
+      </div>
+    </div>
+    <div class="card"><h3>Bin-room statements — mean agreement (1 strongly disagree → 5 strongly agree)</h3>
+      <table id="matrix"></table></div>
+  </section>
+
+  <!-- ===================== REPORTING ===================== -->
+  <section id="tab-reporting" role="tabpanel" aria-labelledby="tabbtn-reporting">
+    <h2>Reporting</h2>
+    <div class="kpis" id="rep-kpis"></div>
+
+    <div class="two" style="margin-top:12px">
+      <div class="card"><h3>Contamination rate by stream</h3><div id="stream-bars"></div></div>
+      <div class="card"><h3>Melbourne vs Sydney (rates)</h3><table id="city-table"></table></div>
+    </div>
+
+    <div class="two">
+      <div class="card">
+        <h3>Resident clarity ↔ recycling contamination</h3>
+        <svg id="scatter" viewBox="0 0 420 290" width="100%" height="290" role="img"
+             aria-label="Scatter plot of resident clarity score against recycling contamination rate"></svg>
+        <p class="muted" id="linkage-note"></p>
+      </div>
+      <div class="card">
+        <h3>Trust grade mix (A best → D worst)</h3>
+        <div id="grades"></div>
+        <p class="muted">Grade combines data completeness and QA flags per building:
+          A = 0 flag points · B = 1–2 · C = 3–4 · D ≥ 5 (High 3 · Medium 2 · Low 1).</p>
+        <h3 style="margin-top:14px">Downloads</h3>
+        <div class="dl">
+          <a href="downloads/BinSight_Executive_Dashboard.xlsx">BinSight_Executive_Dashboard.xlsx</a>
+          <a class="ghost" href="downloads/Council_Brief.pdf">Council_Brief.pdf</a>
+          <a class="ghost" href="downloads/BinSight_Executive_Dashboard_Pivot.xlsx">PivotTable workbook (xlsx)</a>
+          <a class="ghost" href="data/metrics.json">metrics.json</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>Building filter — all <span id="nbld"></span> sites</h3>
+      <div class="controls">
+        <select id="cityFilter"><option value="">All cities</option><option>Melbourne</option><option>Sydney</option></select>
+        <select id="gradeFilter"><option value="">All trust grades</option><option>A</option><option>B</option><option>C</option><option>D</option></select>
+        <input id="search" placeholder="Search building or suburb…">
+        <span class="muted" id="rowcount"></span>
+      </div>
+      <div class="tablewrap"><table id="building-table"></table></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div id="footer-disclaimer"></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

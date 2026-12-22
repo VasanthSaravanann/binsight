@@ -1,0 +1,48 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>Council Brief — BinSight</title>
+<style>
+@page { size: A4; margin: 12mm; }
+* { box-sizing: border-box; }
+body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1c2333; margin: 0; font-size: 10.5pt; line-height: 1.42; }
+.banner { background:#fff2cc; color:#7f6000; font-size:8pt; padding:6px 10px; border-radius:4px; margin-bottom:10px; }
+h1 { font-size: 21pt; margin: 0 0 2px; color:#1f3864; letter-spacing:-0.01em; }
+.sub { color:#5b6474; font-size: 9.5pt; margin: 0 0 12px; }
+ul { margin: 0 0 12px; padding-left: 16px; }
+li { margin-bottom: 6px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 10px; }
+.card { border: 1px solid #d5dbe6; border-radius: 6px; padding: 10px 12px; }
+.card h2 { font-size: 10.5pt; margin: 0 0 8px; color: #1f3864; }
+.bar-row { display:flex; align-items:center; gap:6px; margin: 4px 0; font-size: 9pt; }
+.bar-row .lbl { width: 78px; flex: none; } .bar-row .lbl.sm { width: 110px; font-size: 8.4pt; }
+.bar-row .bar { flex:1; background:#eef1f6; height:9px; border-radius:5px; overflow:hidden; }
+.bar-row .bar i { display:block; height:100%; background:#2f6b4f; }
+.bar-row .bar i.alt { background:#3d5a9e; }
+.bar-row .val { width: 42px; text-align:right; flex:none; font-variant-numeric: tabular-nums; }
+table { width:100%; border-collapse: collapse; font-size: 9pt; }
+td, th { text-align:left; padding: 3px 4px; border-bottom: 1px solid #e3e7ee; }
+th { color:#5b6474; font-weight:600; }
+.foot { margin-top: 10px; color:#5b6474; font-size: 7.6pt; border-top:1px solid #d5dbe6; padding-top:6px; }
+</style></head><body>
+<h1>Council Brief</h1>
+<p class="sub">BinSight · 62 apartment buildings · 31 Melbourne (VIC 4-stream) · 31 Sydney (NSW 3-stream) ·
+generated 2026-12-22 · sha 1e37f33f565e · seed 20261222</p>
+<ul><li>Across 62 apartment buildings, <b>74.2%</b> of bin mass was diverted from landfill (Melbourne 79.6%; Sydney 66.8%).</li><li>Recycling is the quality problem: <b>34.4%</b> of recycling bins carried contamination. Top categories: Soft Plastics (17), Bagged Recycling (11), Textiles (10).</li><li>Buildings whose residents rate signage clarity lowest carry <b>4.0×</b> the mean recycling contamination of the highest-clarity quartile (53.3% vs 13.3%, ρ = -0.249, n = 62).</li><li>Data quality: <b>49</b> records were flagged for review; the QA pipeline caught <b>46/46</b> planted defects with 0 false positives.</li></ul>
+<div class="grid">
+  <div class="card"><h2>Contamination rate by stream</h2><div class="bar-row"><span class="lbl">Landfill</span><span class="bar"><i style="width:2%"></i></span><span class="val">0.0%</span></div><div class="bar-row"><span class="lbl">Recycling</span><span class="bar"><i style="width:100%"></i></span><span class="val">34.4%</span></div><div class="bar-row"><span class="lbl">FOGO</span><span class="bar"><i style="width:59%"></i></span><span class="val">20.3%</span></div><div class="bar-row"><span class="lbl">Glass</span><span class="bar"><i style="width:75%"></i></span><span class="val">25.8%</span></div></div>
+  <div class="card"><h2>Top five resident barriers (responses)</h2><div class="bar-row"><span class="lbl sm">Signage unclear</span><span class="bar"><i class="alt" style="width:100%"></i></span><span class="val">74</span></div><div class="bar-row"><span class="lbl sm">No space in the bin room</span><span class="bar"><i class="alt" style="width:80%"></i></span><span class="val">59</span></div><div class="bar-row"><span class="lbl sm">Bins overflow</span><span class="bar"><i class="alt" style="width:77%"></i></span><span class="val">57</span></div><div class="bar-row"><span class="lbl sm">Don't know what goes where</span><span class="bar"><i class="alt" style="width:73%"></i></span><span class="val">54</span></div><div class="bar-row"><span class="lbl sm">No FOGO bins</span><span class="bar"><i class="alt" style="width:41%"></i></span><span class="val">30</span></div></div>
+</div>
+<div class="card"><h2>City comparison (rates; stream sets differ by state)</h2>
+<table>
+<tr><th>Metric</th><th>Melbourne</th><th>Sydney</th></tr>
+<tr><td>Landfill diversion rate</td><td>79.6%</td><td>66.8%</td></tr>
+<tr><td>Overall contamination rate</td><td>21.3%</td><td>16.7%</td></tr>
+<tr><td>Recycling contamination rate</td><td>43.8%</td><td>25.0%</td></tr>
+<tr><td>Resident clarity score (1–5)</td><td>3.077</td><td>3.27</td></tr>
+<tr><td>Residents reporting FOGO bins</td><td>58.4%</td><td>56.9%</td></tr>
+</table></div>
+<p class="foot">Definitions: diversion rate = 1 − landfill kg / total kg (mass-based, clean weights);
+contamination rate = contaminated bin records / bin records. Demo dataset: the clarity-to-contamination
+relationship is designed into the generated data, not an empirical finding. QA: 46/46
+planted defects caught, 0 false positives from 49 exception rows.
+Full data: metrics.json (sha 1e37f33f565e).</p>
+</body></html>
