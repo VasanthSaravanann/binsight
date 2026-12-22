@@ -1,0 +1,61 @@
+building_id,city,suburb,council,bin_records,contamination_rate,recycling_bins,recycling_contamination_rate,total_kg,landfill_kg,diversion_rate,trust_grade,flag_count,flag_points,responses,sentiment_clarity,fogo_yes_share
+MEL-001,Melbourne,Melbourne,City of Melbourne,4,0.25,1,1.0,338.9,47.8,0.859,A,0,0,4,3.5,0.75
+MEL-002,Melbourne,Docklands,City of Melbourne,4,0.25,1,0.0,1280.9,287.5,0.7755,A,0,0,4,2.625,0.75
+MEL-003,Melbourne,Southbank,City of Melbourne,4,0.25,1,1.0,761.5,200.0,0.7374,D,3,7,4,3.188,0.5
+MEL-004,Melbourne,Fitzroy,Yarra,4,0.5,1,1.0,308.4,0.0,1.0,D,3,7,3,2.417,0.333
+MEL-005,Melbourne,Collingwood,Yarra,4,0.0,1,0.0,361.4,53.2,0.8528,A,0,0,4,4.312,0.75
+MEL-006,Melbourne,Richmond,Yarra,4,0.25,1,0.0,339.6,51.6,0.8481,A,0,0,4,3.938,0.75
+MEL-007,Melbourne,Northcote,Darebin,4,0.25,1,0.0,1560.1,341.8,0.7809,A,0,0,4,1.625,0.5
+MEL-008,Melbourne,Brunswick,Merri-bek,4,0.5,1,1.0,712.1,148.7,0.7912,D,3,7,4,1.25,1.0
+MEL-009,Melbourne,Coburg,Merri-bek,4,0.25,1,0.0,365.2,56.6,0.845,A,0,0,4,4.312,0.75
+MEL-010,Melbourne,Kensington,Moonee Valley,4,0.25,1,1.0,914.4,200.9,0.7803,B,1,1,5,1.75,1.0
+MEL-011,Melbourne,Footscray,Maribyrnong,4,0.25,1,1.0,898.7,228.3,0.746,C,1,3,3,2.083,1.0
+MEL-012,Melbourne,St Kilda,Port Phillip,4,0.0,1,0.0,1389.0,273.5,0.8031,A,0,0,4,2.812,0.5
+MEL-013,Melbourne,Prahran,Stonnington,4,0.25,1,0.0,1362.5,344.3,0.7473,B,1,1,5,2.35,0.8
+MEL-014,Melbourne,Ascot Vale,Moonee Valley,4,0.0,1,0.0,1353.2,281.7,0.7918,A,0,0,5,4.75,0.8
+MEL-015,Melbourne,Parkville,City of Melbourne,4,0.0,1,0.0,1483.9,332.0,0.7763,A,0,0,4,2.375,1.0
+MEL-016,Melbourne,Carlton,City of Melbourne,4,0.0,1,0.0,346.3,62.6,0.8192,B,1,1,4,3.5,0.75
+MEL-017,Melbourne,Melbourne,City of Melbourne,3,0.3333,1,1.0,188.2,67.2,0.6429,D,3,6,4,1.562,0.75
+MEL-018,Melbourne,Docklands,City of Melbourne,4,0.0,1,0.0,839.4,125.8,0.8501,A,0,0,4,4.5,0.75
+MEL-019,Melbourne,Southbank,City of Melbourne,4,0.25,1,1.0,823.2,162.6,0.8025,A,0,0,4,3.75,0.75
+MEL-020,Melbourne,Fitzroy,Yarra,4,0.5,1,0.0,409.1,71.4,0.8255,B,1,1,4,4.125,0.75
+MEL-021,Melbourne,Collingwood,Yarra,4,0.25,1,1.0,683.7,180.2,0.7364,C,2,4,3,4.833,0.667
+MEL-022,Melbourne,Richmond,Yarra,4,0.0,1,0.0,1481.5,320.9,0.7834,B,1,1,4,4.5,0.75
+MEL-023,Melbourne,Northcote,Darebin,4,0.5,1,1.0,943.2,182.5,0.8065,A,0,0,4,1.312,0.5
+MEL-024,Melbourne,Brunswick,Merri-bek,4,0.25,1,1.0,822.8,160.9,0.8044,A,0,0,3,3.417,0.667
+MEL-025,Melbourne,Coburg,Merri-bek,4,0.25,1,0.0,338.3,60.6,0.8209,C,1,3,4,4.375,0.5
+MEL-026,Melbourne,Kensington,Moonee Valley,4,0.25,1,1.0,391.1,57.8,0.8522,B,1,1,4,1.5,0.5
+MEL-027,Melbourne,Footscray,Maribyrnong,4,0.0,1,0.0,429.0,76.8,0.821,A,0,0,4,1.688,0.75
+MEL-028,Melbourne,St Kilda,Port Phillip,4,0.25,1,0.0,379.0,62.8,0.8343,A,0,0,4,1.438,0.5
+MEL-029,Melbourne,Prahran,Stonnington,4,0.0,1,0.0,790.3,125.5,0.8412,A,0,0,4,4.438,1.0
+MEL-030,Melbourne,Ascot Vale,Moonee Valley,4,0.25,1,1.0,698.8,142.5,0.7961,B,1,1,4,3.562,0.5
+SYD-001,Sydney,Haymarket,City of Sydney,3,0.0,1,0.0,213.0,67.6,0.6826,A,0,0,5,4.65,0.2
+SYD-002,Sydney,Zetland,City of Sydney,3,0.3333,1,1.0,558.7,245.3,0.5609,A,0,0,5,1.8,0.4
+SYD-003,Sydney,Surry Hills,City of Sydney,3,0.0,1,0.0,633.3,178.6,0.718,A,0,0,4,4.375,0.5
+SYD-004,Sydney,Newtown,Inner West,3,0.0,1,0.0,475.5,122.2,0.743,B,1,1,6,4.458,0.5
+SYD-005,Sydney,Marrickville,Inner West,3,0.3333,1,1.0,233.5,84.9,0.6364,D,3,7,4,3.188,0.0
+SYD-006,Sydney,Leichhardt,Inner West,3,0.0,1,0.0,787.2,217.0,0.7243,B,1,1,4,2.938,0.5
+SYD-007,Sydney,Ashfield,Inner West,3,0.6667,1,1.0,591.7,234.8,0.6032,D,2,6,4,2.938,1.0
+SYD-008,Sydney,Randwick,Randwick,3,0.3333,1,1.0,835.0,243.0,0.709,A,0,0,2,2.5,1.0
+SYD-009,Sydney,Kingsford,Randwick,3,0.0,1,0.0,175.8,44.2,0.7486,A,0,0,4,4.562,0.75
+SYD-010,Sydney,Bondi,Waverley,3,0.0,1,0.0,773.0,225.4,0.7084,A,0,0,4,1.75,0.0
+SYD-011,Sydney,Bondi Junction,Waverley,3,0.0,1,0.0,662.9,236.1,0.6438,A,0,0,4,2.562,0.5
+SYD-012,Sydney,Coogee,Randwick,3,0.6667,1,1.0,465.8,196.2,0.5788,A,0,0,4,2.688,1.0
+SYD-013,Sydney,Parramatta,Parramatta,3,0.0,1,0.0,247.5,78.1,0.6844,B,1,1,4,3.25,0.25
+SYD-014,Sydney,Chatswood,Willoughby,3,0.0,1,0.0,546.6,130.8,0.7607,A,0,0,3,1.833,0.333
+SYD-015,Sydney,Hurstville,Georges River,3,0.0,1,0.0,618.4,211.5,0.658,A,0,0,4,1.688,0.5
+SYD-016,Sydney,Sydney,City of Sydney,3,0.0,1,0.0,651.1,232.9,0.6423,A,0,0,4,4.5,0.25
+SYD-017,Sydney,Haymarket,City of Sydney,3,0.3333,1,0.0,600.0,142.4,0.7627,A,0,0,4,1.812,0.25
+SYD-018,Sydney,Zetland,City of Sydney,3,0.3333,1,0.0,986.2,254.2,0.7422,A,0,0,3,3.083,0.333
+SYD-019,Sydney,Surry Hills,City of Sydney,3,0.6667,1,1.0,796.0,203.9,0.7438,B,1,1,4,4.188,0.5
+SYD-020,Sydney,Newtown,Inner West,3,0.0,1,0.0,231.0,76.5,0.6688,A,0,0,4,3.375,0.25
+SYD-021,Sydney,Marrickville,Inner West,3,0.0,1,0.0,538.8,187.0,0.6529,B,1,1,4,4.438,0.75
+SYD-022,Sydney,Leichhardt,Inner West,3,0.3333,1,0.0,200.8,77.1,0.616,B,1,1,4,1.562,0.25
+SYD-023,Sydney,Ashfield,Inner West,3,0.0,1,0.0,492.1,225.1,0.5426,A,0,0,4,4.875,0.75
+SYD-024,Sydney,Randwick,Randwick,3,0.0,1,0.0,1101.3,328.6,0.7016,A,0,0,4,2.625,0.5
+SYD-025,Sydney,Kingsford,Randwick,3,0.0,1,0.0,502.6,202.6,0.5969,A,0,0,3,3.75,0.333
+SYD-026,Sydney,Bondi,Waverley,3,0.0,1,0.0,828.5,383.1,0.5376,A,0,0,4,4.562,0.75
+SYD-027,Sydney,Bondi Junction,Waverley,3,0.0,1,0.0,469.2,167.6,0.6428,A,0,0,3,2.333,0.0
+SYD-028,Sydney,Coogee,Randwick,3,0.0,1,0.0,484.9,212.3,0.5622,A,0,0,4,4.5,0.75
+SYD-029,Sydney,Parramatta,Parramatta,3,0.0,1,0.0,173.2,66.2,0.6178,B,1,1,5,2.6,0.0
+SYD-030,Sydney,Chatswood,Willoughby,3,0.3333,1,0.0,208.2,55.5,0.7334,A,0,0,4,3.375,0.5

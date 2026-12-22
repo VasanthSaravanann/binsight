@@ -1,0 +1,574 @@
+{
+ "fetched_at": "2026-12-22T06:48:17+00:00",
+ "survey_id": "424374311",
+ "title": "Resident Recycling & Barriers Survey \u2014 Melbourne & Sydney",
+ "page_id": "81173091",
+ "details": {
+  "title": "Resident Recycling & Barriers Survey \u2014 Melbourne & Sydney",
+  "nickname": "BinSight resident survey",
+  "language": "en",
+  "folder_id": "0",
+  "category": "",
+  "question_count": 10,
+  "page_count": 1,
+  "response_count": 0,
+  "date_created": "2026-12-22T03:56:00",
+  "date_modified": "2026-12-22T06:41:00",
+  "id": "424374311",
+  "buttons_text": {
+   "next_button": "Next",
+   "prev_button": "Prev",
+   "done_button": "Done",
+   "exit_button": ""
+  },
+  "is_owner": true,
+  "owner": "532589447",
+  "footer": true,
+  "theme_id": "23484975",
+  "template_id": null,
+  "custom_variables": {},
+  "href": "https://api.surveymonkey.com/v3/surveys/424374311",
+  "analyze_url": "https://www.surveymonkey.com/analyze/qPOZ67XgtvTNvs7lGIRJ7szhAE9MYCjBv78O0NhPDI4_3D",
+  "edit_url": "https://www.surveymonkey.com/create/?sm=qPOZ67XgtvTNvs7lGIRJ7szhAE9MYCjBv78O0NhPDI4_3D",
+  "collect_url": "https://www.surveymonkey.com/collect/list?sm=qPOZ67XgtvTNvs7lGIRJ7szhAE9MYCjBv78O0NhPDI4_3D",
+  "summary_url": "https://www.surveymonkey.com/summary/qPOZ67XgtvTNvs7lGIRJ7szhAE9MYCjBv78O0NhPDI4_3D",
+  "preview": "https://www.surveymonkey.com/r/Preview/?sm=ZJiAMiQy_2FE_2BAS5ELaTpE0Wcpm_2F9zPVsQYxF4rVMsnkAOIs4jP_2B_2FvXpYcK7kn9ago",
+  "pages": [
+   {
+    "title": "",
+    "description": "",
+    "position": 1,
+    "question_count": 10,
+    "id": "81173091",
+    "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091",
+    "questions": [
+     {
+      "id": "313451558",
+      "position": 1,
+      "visible": true,
+      "family": "open_ended",
+      "subtype": "single",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "What is your building ID? (e.g. MEL-012 or SYD-004)"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451558"
+     },
+     {
+      "id": "313451559",
+      "position": 2,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "Which city is your building in?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451559",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Melbourne",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944119"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Sydney",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944120"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451560",
+      "position": 3,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "Does your building have FOGO (food and garden organics) bins?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451560",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Yes",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944121"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "No",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944122"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "Not sure",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944123"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451562",
+      "position": 4,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "If your building has FOGO bins, how often do you use them?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451562",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Every time",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944134"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Sometimes",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944135"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "Never",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944136"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451568",
+      "position": 5,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "What is the biggest barrier to recycling properly where you live?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451568",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Signage unclear",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944175"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Bins overflow",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944176"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "No space in the bin room",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944177"
+        },
+        {
+         "position": 4,
+         "visible": true,
+         "text": "Don't know what goes where",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944178"
+        },
+        {
+         "position": 5,
+         "visible": true,
+         "text": "No FOGO bins",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944179"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451631",
+      "position": 6,
+      "visible": true,
+      "family": "matrix",
+      "subtype": "single",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "How much do you agree about your bin room?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451631",
+      "answers": {
+       "rows": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Instructions are clear",
+         "id": "2181944495"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Bin labels are clear",
+         "id": "2181944496"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "The bin room is clean",
+         "id": "2181944497"
+        },
+        {
+         "position": 4,
+         "visible": true,
+         "text": "There is enough space in the bin room",
+         "id": "2181944498"
+        }
+       ],
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Strongly disagree",
+         "id": "2181944499",
+         "is_na": false,
+         "description": ""
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Disagree",
+         "id": "2181944500",
+         "is_na": false,
+         "description": ""
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "Neutral",
+         "id": "2181944501",
+         "is_na": false,
+         "description": ""
+        },
+        {
+         "position": 4,
+         "visible": true,
+         "text": "Agree",
+         "id": "2181944502",
+         "is_na": false,
+         "description": ""
+        },
+        {
+         "position": 5,
+         "visible": true,
+         "text": "Strongly agree",
+         "id": "2181944503",
+         "is_na": false,
+         "description": ""
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451632",
+      "position": 7,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "Which waste stream is most confusing to you?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451632",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Landfill",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944504"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Recycling",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944505"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "FOGO",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944506"
+        },
+        {
+         "position": 4,
+         "visible": true,
+         "text": "Glass",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944507"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451633",
+      "position": 8,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "Have you received bin-sorting information from your building manager?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451633",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Yes",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944508"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "No",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944509"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "Not sure",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944510"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451634",
+      "position": 9,
+      "visible": true,
+      "family": "multiple_choice",
+      "subtype": "vertical",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "How confident are you about what goes in each bin?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451634",
+      "answers": {
+       "choices": [
+        {
+         "position": 1,
+         "visible": true,
+         "text": "Very unconfident",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944511"
+        },
+        {
+         "position": 2,
+         "visible": true,
+         "text": "Unconfident",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944512"
+        },
+        {
+         "position": 3,
+         "visible": true,
+         "text": "Neutral",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944513"
+        },
+        {
+         "position": 4,
+         "visible": true,
+         "text": "Confident",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944514"
+        },
+        {
+         "position": 5,
+         "visible": true,
+         "text": "Very confident",
+         "quiz_options": {
+          "score": 0
+         },
+         "id": "2181944515"
+        }
+       ]
+      }
+     },
+     {
+      "id": "313451635",
+      "position": 10,
+      "visible": true,
+      "family": "open_ended",
+      "subtype": "single",
+      "layout": null,
+      "sorting": null,
+      "required": null,
+      "validation": null,
+      "forced_ranking": false,
+      "headings": [
+       {
+        "heading": "What stops you from recycling properly?"
+       }
+      ],
+      "href": "https://api.surveymonkey.com/v3/surveys/424374311/pages/81173091/questions/313451635"
+     }
+    ]
+   }
+  ]
+ },
+ "collectors": [
+  {
+   "name": "Melbourne",
+   "id": "441763801",
+   "href": "https://api.surveymonkey.com/v3/collectors/441763801",
+   "type": "weblink",
+   "url": "https://www.surveymonkey.com/r/92QTV5Q",
+   "status": "open"
+  },
+  {
+   "name": "Sydney",
+   "id": "441763805",
+   "href": "https://api.surveymonkey.com/v3/collectors/441763805",
+   "type": "weblink",
+   "url": "https://www.surveymonkey.com/r/92W9KP5",
+   "status": "open"
+  }
+ ],
+ "quota": {
+  "utc_date": "2026-12-22",
+  "calls": 64
+ }
+}

@@ -1,0 +1,26 @@
+name: guardrail
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+      - name: Rebuild dataset and outputs (batch 2)
+        run: python scripts/run_all.py --batch2
+      - name: Verify artifacts (schema, counts, downloads, pivot parts, live sha)
+        run: python scripts/verify_outputs.py --live
+      - name: Banned-token check (standalone project)
+        run: |
+          if git grep -InE "RMIT|ARC TRASH|JR52583|ReGround|ReLondon|TRASH" -- . ':!*.xlsx' ':!*.png' ':!*.pdf' ':!*.zip' ':!.github/workflows/guardrail.yml'; then
+            echo "banned token found"; exit 1
+          fi
+          echo "no banned tokens"

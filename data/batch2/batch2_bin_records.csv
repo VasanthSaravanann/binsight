@@ -1,0 +1,15 @@
+row_id,building_id,audit_date,stream,bin_size_L,fullness_pct,weight_kg,contamination_flag,contamination_category,photo_url
+MEL-031-LAN,MEL-031,2026-12-10,Landfill,240,53,68.3,No,None,https://synth.invalid/photos/mel-031-landfill.jpg
+MEL-031-REC,MEL-031,2026-12-10,Recycling,240,30,56.9,Yes,Textiles,https://synth.invalid/photos/mel-031-recycling.jpg
+MEL-031-FOG,MEL-031,2026-12-10,FOGO,240,75,84.7,Yes,Soft Plastics,https://synth.invalid/photos/mel-031-fogo.jpg
+MEL-031-GLA,MEL-031,2026-12-10,Glass,240,86,142.6,No,None,https://synth.invalid/photos/mel-031-glass.jpg
+SYD-031-LAN,SYD-031,2026-12-10,Landfill,660,35,185.5,No,None,https://synth.invalid/photos/syd-031-landfill.jpg
+SYD-031-REC,SYD-031,2026-12-10,Recycling,660,54,153.8,Yes,Soft Plastics,
+SYD-031-FOG,SYD-031,2026-12-10,FOGO,660,53,185.9,No,None,https://synth.invalid/photos/syd-031-fogo.jpg
+MEL-005-LAN-R2,MEL-005,2026-12-08,Landfill,240,48,53.4,No,None,https://synth.invalid/photos/mel-005-landfill-r2.jpg
+MEL-005-REC-R2,MEL-005,2026-12-08,Recycling,240,32,46.8,No,None,https://synth.invalid/photos/mel-005-recycling-r2.jpg
+MEL-005-FOG-R2,MEL-005,2026-12-08,FOGO,240,92,54.5,No,None,https://synth.invalid/photos/mel-005-fogo-r2.jpg
+MEL-005-GLA-R2,MEL-005,2026-12-08,Glass,240,95,157.8,No,None,https://synth.invalid/photos/mel-005-glass-r2.jpg
+SYD-012-LAN-R2,SYD-012,2026-12-08,Landfill,660,66,186.8,No,None,https://synth.invalid/photos/syd-012-landfill-r2.jpg
+SYD-012-REC-R2,SYD-012,2026-12-08,Recycling,660,32,174.5,Yes,Soft Plastics,https://synth.invalid/photos/syd-012-recycling-r2.jpg
+SYD-012-FOG-R2,SYD-012,2026-12-08,FOGO,660,47,210.5,Yes,Textiles,https://synth.invalid/photos/syd-012-fogo-r2.jpg

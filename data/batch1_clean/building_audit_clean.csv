@@ -1,0 +1,61 @@
+building_id,fulcrum_id,suburb,city,audit_date,council
+MEL-001,19b25cd1-3f7c-453e-b1f8-6c5c153b93b9,Melbourne,Melbourne,2026-11-20,City of Melbourne
+MEL-002,08e1bec5-823f-4baf-9d35-3d6394c92a8f,Docklands,Melbourne,2026-11-18,City of Melbourne
+MEL-003,122ea8b9-2552-4cda-9121-2e6b93e0d2e2,Southbank,Melbourne,2026-10-24,City of Melbourne
+MEL-004,af02ff2a-ec77-40bb-a2be-fd22b9d2892a,Fitzroy,Melbourne,2026-11-02,Yarra
+MEL-005,42277959-5801-492a-a6cf-62e2658d4170,Collingwood,Melbourne,2026-10-27,Yarra
+MEL-006,167eb091-56d8-4cf1-8ff5-51cbfd062199,Richmond,Melbourne,2026-10-17,Yarra
+MEL-007,0f841b15-08b0-424e-aa19-99896df860ca,Northcote,Melbourne,2026-11-02,Darebin
+MEL-008,a6a3ba4b-7226-49e4-8a09-8862bd047b0d,Brunswick,Melbourne,2026-10-07,Merri-bek
+MEL-009,1d72c9ae-cdb7-4ee8-87f4-d9ca34ad8603,Coburg,Melbourne,2026-11-16,Merri-bek
+MEL-010,20d7e98f-0486-40c7-a6b2-d717c040a84a,Kensington,Melbourne,2026-10-09,Moonee Valley
+MEL-011,4214647b-c4f7-4b27-b860-0ac6432f96b2,Footscray,Melbourne,2026-10-19,Maribyrnong
+MEL-012,45062466-f430-4290-a034-498ce2b5da10,St Kilda,Melbourne,2026-11-01,Port Phillip
+MEL-013,77bcbc44-50bc-4c6f-a9e8-64bd15869fab,Prahran,Melbourne,2026-10-21,Stonnington
+MEL-014,0a0b49a7-34a4-4d43-b8b5-bd6737c64855,Ascot Vale,Melbourne,2026-11-04,Moonee Valley
+MEL-015,699a7510-faff-430d-b762-38a6ca06d905,Parkville,Melbourne,2026-10-13,City of Melbourne
+MEL-016,d9c82b7a-b96c-43d0-bb78-16a13e5432a1,Carlton,Melbourne,2026-11-18,City of Melbourne
+MEL-017,05a91125-4a4b-4bd9-bb91-8134247b4182,Melbourne,Melbourne,2026-10-28,City of Melbourne
+MEL-018,34892b65-6844-465d-99d9-9573b6690517,Docklands,Melbourne,2026-11-01,City of Melbourne
+MEL-019,c7a1b0fb-6447-44ca-9ea0-4b104cf77811,Southbank,Melbourne,2026-10-06,City of Melbourne
+MEL-020,0278c941-2619-4314-bc50-af6dcf786539,Fitzroy,Melbourne,2026-11-19,Yarra
+MEL-021,32421edd-ffe3-4933-8252-d022f7a01311,Collingwood,Melbourne,2026-10-17,Yarra
+MEL-022,e9b5c607-9479-4558-85a5-37c490f79495,Richmond,Melbourne,2026-11-09,Yarra
+MEL-023,a7ca4f43-b49b-40cc-bd70-f4d97c4454ba,Northcote,Melbourne,2026-10-23,Darebin
+MEL-024,a19dc569-4156-45f1-8f80-f27775b9799f,Brunswick,Melbourne,2026-10-18,Merri-bek
+MEL-025,4ed7602d-0bfa-489a-9652-842c0ea354b1,Coburg,Melbourne,2026-11-17,Merri-bek
+MEL-026,bf1a3c42-7647-4a2a-be83-40f0c530b014,Kensington,Melbourne,2026-11-03,Moonee Valley
+MEL-027,c3045507-0fd1-445c-b2dd-ad91b395e493,Footscray,Melbourne,2026-11-10,Maribyrnong
+MEL-028,2de2b084-c721-4d5c-833b-52d1cfac86ba,St Kilda,Melbourne,2026-11-18,Port Phillip
+MEL-029,f7203b7e-17f8-4ae9-9b47-3d8919ee4268,Prahran,Melbourne,2026-10-28,Stonnington
+MEL-030,70a4477b-1d61-4f2a-83f7-c3df1abaaaf3,Ascot Vale,Melbourne,2026-10-12,Moonee Valley
+SYD-001,7e93b047-9ecf-45db-a224-15afb5ddd377,Haymarket,Sydney,2026-10-30,City of Sydney
+SYD-002,a7ac48cf-495c-41e0-9456-775f1f7c0213,Zetland,Sydney,2026-10-09,City of Sydney
+SYD-003,c551c76a-32b9-40c6-aefd-bc95cbcb6d6f,Surry Hills,Sydney,2026-11-19,City of Sydney
+SYD-004,8762a513-c521-469d-8414-c3d89b501a3d,Newtown,Sydney,2026-10-07,Inner West
+SYD-005,c91e3a81-af58-4b23-9703-2dfd0ff1c295,Marrickville,Sydney,2026-10-28,Inner West
+SYD-006,1774690c-af78-4ae3-bc18-e0a0ae231332,Leichhardt,Sydney,2026-10-16,Inner West
+SYD-007,0403c8bd-ce70-4add-9601-71f2286b6448,Ashfield,Sydney,2026-11-01,Inner West
+SYD-008,b8b15a3d-1407-495b-96f1-a414acfee404,Randwick,Sydney,2026-11-10,Randwick
+SYD-009,17c49e1a-6fe1-44a8-b48b-23ffebfda91c,Kingsford,Sydney,2026-10-21,Randwick
+SYD-010,e0285e83-7855-4d32-870f-a609fdbcdb40,Bondi,Sydney,2026-10-21,Waverley
+SYD-011,f210324c-0cc0-4d0f-ab1d-d0e0509c8c7b,Bondi Junction,Sydney,2026-10-10,Waverley
+SYD-012,2fe1f603-5897-445f-b377-8b89d0873a97,Coogee,Sydney,2026-10-14,Randwick
+SYD-013,7d7708b5-2111-48b5-a998-6c8b033d2a55,Parramatta,Sydney,2026-10-19,Parramatta
+SYD-014,85d7ca20-8174-46ca-98a8-3f651581d419,Chatswood,Sydney,2026-11-09,Willoughby
+SYD-015,b1f73e12-9081-457e-b008-3f354180e7bd,Hurstville,Sydney,2026-11-15,Georges River
+SYD-016,6490ce7d-0624-4d9b-899e-e4c65083866b,Sydney,Sydney,2026-10-30,City of Sydney
+SYD-017,fd03a68f-3b66-46b9-8af1-cc9727d3389a,Haymarket,Sydney,2026-10-21,City of Sydney
+SYD-018,8d778f1d-8b70-4325-ac28-2f2e0c9f3997,Zetland,Sydney,2026-10-06,City of Sydney
+SYD-019,cd7c3a22-2a65-4ad2-a65f-c77ae8fb3b75,Surry Hills,Sydney,2026-10-21,City of Sydney
+SYD-020,4a25b0ef-47c0-4f03-a092-161174b83413,Newtown,Sydney,2026-11-03,Inner West
+SYD-021,c894879f-577c-4ecf-8355-4d4d4ef07037,Marrickville,Sydney,2026-10-28,Inner West
+SYD-022,72e13bdf-dd72-44a4-94d3-0f6cd9fa647b,Leichhardt,Sydney,2026-10-05,Inner West
+SYD-023,1f74cfe5-c525-43fd-9ab5-5915f4261940,Ashfield,Sydney,2026-10-30,Inner West
+SYD-024,fb4a8782-8c6e-43df-9cda-4f0733b43be9,Randwick,Sydney,2026-11-04,Randwick
+SYD-025,7718875f-e152-40cc-b118-ee9b5a5f1dff,Kingsford,Sydney,2026-10-11,Randwick
+SYD-026,ba333f57-841d-4e71-a80e-4122f2dbe2aa,Bondi,Sydney,2026-10-18,Waverley
+SYD-027,a2275e50-b9e6-4531-aa9c-6dd76869632d,Bondi Junction,Sydney,2026-10-10,Waverley
+SYD-028,8504be5d-ac3e-47ba-b353-7f5a00ffef19,Coogee,Sydney,2026-11-09,Randwick
+SYD-029,e17d8e3c-0a6e-499f-acb5-ecbf4b059462,Parramatta,Sydney,2026-11-20,Parramatta
+SYD-030,0082b242-e1fd-46cc-bf46-38a226d3403c,Chatswood,Sydney,2026-10-10,Willoughby

@@ -1,0 +1,4 @@
+# Fulcrum export header — join keys verified 2026-12-22 from the parent export
+parent: fulcrum_id,created_at,updated_at,created_by,updated_by,system_created_at,system_updated_at,version,status,project,assigned_to,gps_device_capture,latitude,longitude,geometry,building_id,audit_date,city,suburb,council,gps_coords,auditor_name,notes
+child:  fulcrum_id,fulcrum_parent_id,fulcrum_record_id,version,gps_device_capture,latitude,longitude,geometry,created_at,updated_at,created_by,updated_by,stream,bin_size_L,fullness_pct,weight_kg,contamination_flag,contamination_category,photo_url
+# parent -> fulcrum_id ; child -> fulcrum_parent_id (Fulcrum Exporter naming; Downloader uses _record_id / _parent_id)

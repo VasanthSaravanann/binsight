@@ -1,0 +1,45 @@
+defect_id,batch,source,record_id,rule_id,field,planted_value,expected_flag,note
+D001,1,audit,MEL-003-REC,R-01,photo_url,,R-01,contamination_flag=Yes with blank photo
+D002,1,audit,MEL-011-REC,R-01,photo_url,,R-01,contamination_flag=Yes with blank photo
+D003,1,audit,SYD-005-REC,R-01,photo_url,,R-01,contamination_flag=Yes with blank photo
+D004,1,audit,SYD-007-REC,R-01,photo_url,,R-01,contamination_flag=Yes with blank photo
+D005,1,audit,MEL-017-REC,R-01,photo_url,,R-01,contamination_flag=Yes with blank photo
+D006,1,audit,MEL-008-REC,R-02,weight_kg,999.0,R-02,outlier weight 999 kg
+D007,1,audit,MEL-021-FOG,R-02,weight_kg,999.0,R-02,outlier weight 999 kg
+D008,1,audit,MEL-004-LAN,R-02,weight_kg,-12.5,R-02,negative weight
+D009,1,audit,MEL-025-REC,R-02,weight_kg,-3.0,R-02,negative weight
+D010,1,audit,P-MEL-004,R-03,building_id,MEL_04,R-03,typo for MEL-004
+D011,1,audit,P-SYD-007,R-03,building_id,SYD_07,R-03,typo for SYD-007
+D012,1,audit,MEL-003-FOG-DUP,R-04,audit_date,duplicate of MEL-003-FOG,R-04,duplicate submission same building+date
+D013,1,audit,MEL-008-LAN-DUP,R-04,audit_date,duplicate of MEL-008-LAN,R-04,duplicate submission same building+date
+D014,1,audit,SYD-005-LAN-DUP,R-04,audit_date,duplicate of SYD-005-LAN,R-04,duplicate submission same building+date
+D015,1,audit,P-MEL-017,R-05,stream,(missing: Glass),R-05,building missing expected stream
+D016,1,survey,R0001,R-06,building_id,,R-06,blank building_id
+D017,1,survey,R0002,R-06,building_id,,R-06,blank building_id
+D018,1,survey,R0003,R-06,building_id,,R-06,blank building_id
+D019,1,survey,R0004,R-06,building_id,,R-06,blank building_id
+D020,1,survey,R0005,R-06,building_id,,R-06,blank building_id
+D021,1,survey,R0006,R-06,building_id,,R-06,blank building_id
+D022,1,survey,R0007,R-06,building_id,,R-06,blank building_id
+D023,1,survey,R0008,R-06,building_id,,R-06,blank building_id
+D024,1,survey,R0009,R-06,building_id,,R-06,blank building_id
+D025,1,survey,R0010,R-06,building_id,,R-06,blank building_id
+D026,1,survey,R0011,R-06,building_id,,R-06,blank building_id
+D027,1,survey,R0012,R-06,building_id,,R-06,blank building_id
+D028,1,survey,R0013,R-07,custom_variables.suburb,Leichhardtx,R-07,suburb spelling not in reference list
+D029,1,survey,R0014,R-07,custom_variables.suburb,Ascot Valex,R-07,suburb spelling not in reference list
+D030,1,survey,R0015,R-07,custom_variables.suburb,Leichhardtx,R-07,suburb spelling not in reference list
+D031,1,survey,R0016,R-07,custom_variables.suburb,Surry Hillsx,R-07,suburb spelling not in reference list
+D032,1,survey,R0017,R-07,custom_variables.suburb,Paramatta,R-07,suburb spelling not in reference list
+D033,1,survey,R0018,R-07,custom_variables.suburb,Newtwn,R-07,suburb spelling not in reference list
+D034,1,survey,R0019,R-07,custom_variables.suburb,Fitzroyy,R-07,suburb spelling not in reference list
+D035,1,survey,R0020,R-07,custom_variables.suburb,Kensingtn,R-07,suburb spelling not in reference list
+D036,1,survey,R0021,R-07,custom_variables.suburb,Melbournex,R-07,suburb spelling not in reference list
+D037,1,survey,R0022,R-07,custom_variables.suburb,Collingwoodx,R-07,suburb spelling not in reference list
+D038,1,survey,R0023,R-07,custom_variables.suburb,Carltn,R-07,suburb spelling not in reference list
+D039,1,survey,R0024,R-07,custom_variables.suburb,Richmund,R-07,suburb spelling not in reference list
+D040,1,survey,R0025,R-07,custom_variables.suburb,Prahram,R-07,suburb spelling not in reference list
+D041,1,survey,R0028,R-10,Q4 usage,Every time,R-10,Q3=No but Q4 answered
+D042,1,survey,R0043,R-10,Q4 usage,Sometimes,R-10,Q3=No but Q4 answered
+D043,1,survey,R0048,R-10,Q4 usage,Never,R-10,Q3=No but Q4 answered
+D044,1,survey,R0049,R-10,Q4 usage,Every time,R-10,Q3=No but Q4 answered
